@@ -1,4 +1,4 @@
-# Zotero-Zugriff – ein Skill für Claude
+# zotero-api-skill – Zotero-Zugriff für Claude
 
 Ein [Agent Skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview), mit dem Claude Quellen in deiner Zotero-Bibliothek suchen, lesen, anlegen und ändern kann – über die [Zotero Web API v3](https://www.zotero.org/support/dev/web_api/v3/start).
 
@@ -7,7 +7,7 @@ Der API-Schlüssel bleibt dabei auf deinem Rechner: Das mitgelieferte Skript lä
 ## Inhalt
 
 ```
-zotero-zugriff/
+zotero-api-skill/
 ├── SKILL.md              # Anleitung für Claude
 ├── secrets.example.json  # Vorlage für die Zugangsdaten
 └── scripts/
@@ -20,17 +20,17 @@ zotero-zugriff/
 2. **Zugangsdaten hinterlegen** – außerhalb des Skill-Ordners, z. B.:
    ```bash
    mkdir -p ~/.secrets && chmod 700 ~/.secrets
-   cp zotero-zugriff/secrets.example.json ~/.secrets/secrets.json
+   cp zotero-api-skill/secrets.example.json ~/.secrets/secrets.json
    chmod 600 ~/.secrets/secrets.json
    # Datei öffnen und api_key / user_id eintragen
    ```
    Alternativ die Umgebungsvariablen `ZOTERO_API_KEY` und `ZOTERO_USER_ID` setzen oder mit `ZOTERO_SECRETS` auf eine andere Datei zeigen.
 3. **Skill installieren:**
-   - *Claude-App (claude.ai / Desktop):* Den Ordner `zotero-zugriff` als ZIP packen und unter **Einstellungen → Fähigkeiten → Skills** hochladen.
-   - *Claude Code:* Den Ordner nach `~/.claude/skills/zotero-zugriff` kopieren.
+   - *Claude-App (claude.ai / Desktop):* Den Ordner `zotero-api-skill` als ZIP packen und unter **Einstellungen → Fähigkeiten → Skills** hochladen.
+   - *Claude Code:* Den Ordner nach `~/.claude/skills/zotero-api-skill` kopieren.
 4. **Testen:**
    ```bash
-   python3 zotero-zugriff/scripts/zotero.py test
+   python3 zotero-api-skill/scripts/zotero.py test
    ```
    Erwartet: `"ok": true`.
 
