@@ -1,5 +1,5 @@
 ---
-name: zotero-zugriff
+name: zotero-api-skill
 description: Verwenden, wenn Quellen in der eigenen Zotero-Bibliothek gelesen, gesucht, angelegt, geprüft oder zitiert werden sollen – über das mitgelieferte Skript scripts/zotero.py, das den API-Schlüssel selbst lädt; den Schlüssel nie erfragen oder auslesen.
 ---
 
